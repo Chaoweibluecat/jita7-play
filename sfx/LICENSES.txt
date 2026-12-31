@@ -1,0 +1,14 @@
+猫咪音效来源与许可
+
+Kerzoven 《Cat Purr & Meow》 · OpenGameArt · CC0 1.0
+https://opengameart.org/content/cat-purr-meow
+https://opengameart.org/sites/default/files/cat_mewpurr2.wav
+
+两段音效均取自作者亲自录制的同一段猫叫与呼噜声，原始素材可能有少量背景声。
+cat-murmur.wav：原录音 0.35–1.32 秒，降速至 93%。
+cat-reply.wav：原录音 0.364–0.842 秒，降速至 86%。
+均经过裁剪、高通滤波、低通滤波、均衡、淡入淡出及电平调整；44.1 kHz、16 位、单声道 PCM WAV。
+
+两个剪辑版本同样按 CC0 1.0 Universal 提供，可用于商业游戏、修改及再分发。
+许可摘要 https://creativecommons.org/publicdomain/zero/1.0/
+法律文本 https://creativecommons.org/publicdomain/zero/1.0/legalcode
